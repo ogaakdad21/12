@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <LinearLayout
+        android:orientation="vertical"
+        android:padding="20dp"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content">
+
+        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:textStyle="bold" android:textSize="18sp"
+            android:text="Vodafone MITM" />
+
+        <TextView android:id="@+id/status" android:layout_width="match_parent"
+            android:layout_height="wrap_content" android:paddingTop="10dp" android:paddingBottom="10dp"
+            android:text="الحالة: متوقف" />
+
+        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:text="اسم حزمة التطبيق المستهدف:" />
+
+        <EditText android:id="@+id/pkg" android:layout_width="match_parent"
+            android:layout_height="wrap_content" android:inputType="text"
+            android:text="com.emeint.android.myservices" />
+
+        <Button android:id="@+id/install" android:layout_width="match_parent"
+            android:layout_height="wrap_content" android:text="1. تثبيت الشهادة في النظام (روت)" />
+
+        <Button android:id="@+id/export" android:layout_width="match_parent"
+            android:layout_height="wrap_content" android:text="2. تصدير الشهادة للتثبيت اليدوي" />
+
+        <Button android:id="@+id/start" android:layout_width="match_parent"
+            android:layout_height="wrap_content" android:text="3. ابدأ الاعتراض" />
+
+        <Button android:id="@+id/stop" android:layout_width="match_parent"
+            android:layout_height="wrap_content" android:text="4. إيقاف" />
+
+        <Button android:id="@+id/open" android:layout_width="match_parent"
+            android:layout_height="wrap_content" android:text="افتح التطبيق المستهدف" />
+
+        <Button android:id="@+id/flows" android:layout_width="match_parent"
+            android:layout_height="wrap_content" android:text="الريكويستات" />
+
+        <TextView android:id="@+id/log" android:layout_width="match_parent"
+            android:layout_height="wrap_content" android:paddingTop="14dp"
+            android:textIsSelectable="true" android:textSize="12sp" />
+    </LinearLayout>
+</ScrollView>
